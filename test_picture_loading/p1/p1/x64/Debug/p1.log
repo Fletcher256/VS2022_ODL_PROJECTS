@@ -1,0 +1,22 @@
+﻿  main.cpp
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\items.h(19,16): warning C4091: “typedef ”: 没有声明变量时忽略“POINT_D”的左侧
+  (编译源文件“main.cpp”)
+  
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\main.cpp(242,64): warning C4267: “参数”: 从“size_t”转换到“const int”，可能丢失数据
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\main.cpp(248,45): warning C4267: “参数”: 从“size_t”转换到“const int”，可能丢失数据
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\main.cpp(250,25): warning C4267: “参数”: 从“size_t”转换到“const int”，可能丢失数据
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\main.cpp(667,15): warning C4018: “<”: 有符号/无符号不匹配
+  resourses.cpp
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\items.h(19,16): warning C4091: “typedef ”: 没有声明变量时忽略“POINT_D”的左侧
+  (编译源文件“resourses.cpp”)
+  
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(1024,32): warning C4267: “return”: 从“size_t”转换到“const int”，可能丢失数据
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(1648,9): warning C4267: “return”: 从“size_t”转换到“const int”，可能丢失数据
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(2053,25): warning C4018: “>=”: 有符号/无符号不匹配
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(2448,46): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码...
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(340,1): warning C4172: 返回局部变量的地址或临时 : frame_hit
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(294,1): warning C4172: 返回局部变量的地址或临时 : frame_glint
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(1024,1): warning C4172: 返回局部变量的地址或临时 
+F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\resourses.cpp(1648,1): warning C4172: 返回局部变量的地址或临时 
+  p1.vcxproj -> F:\code_space\IDE\code(vs2022)\vs2022\test_picture_loading\p1\x64\Debug\p1.exe
